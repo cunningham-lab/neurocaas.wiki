@@ -1,0 +1,1 @@
+Welcome to the neurocaas wiki! This wiki contains development notes, feature descriptions, and work plans for the NeuroCAAS project. These notes are generated directly from scripts (see /docs/scripts), and will be updated to be kept in line with updates to the source code. 
